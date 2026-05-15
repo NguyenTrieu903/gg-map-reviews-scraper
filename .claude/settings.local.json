@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"c:\\\\igs\\\\dev\\\\projects\\\\google-maps-review-scraper-main\" -Force)",
+      "Bash(Select-Object Name, PSIsContainer)",
+      "Bash(npm --version)",
+      "Bash(npm install *)",
+      "Bash(npx tsx *)",
+      "Bash(Start-Sleep -Seconds 3)",
+      "Bash(Get-Content \"C:\\\\Users\\\\trieu123\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--igs-dev-projects-google-maps-review-scraper-main\\\\4afac1f7-3117-4455-8a5c-41c44035329a\\\\tasks\\\\bp9egg5op.output\")",
+      "Bash(node -e \"const u='https://www.google.com/maps/place/Dreamplex+Ngo+Quang+Huy/@10.8042881,106.7324532,17z/data=!3m1!4b1!4m6!3m5!1s0x317527b55ef75c61:0xa32a35994964b924!8m2!3d10.8042828!4d106.7350281!16s%2Fg%2F11lfqhz77b?entry=ttu&g_ep=EgoyMDI2MDUxMi4wIKXMDSoASAFQAw%3D%3D'; console.log\\('http://localhost:3000/reviews?url=' + encodeURIComponent\\(u\\) + '&sort_type=newest&pages=max&clean=true'\\);\")",
+      "Bash(netstat -ano)",
+      "Bash(findstr \":3000\")",
+      "Bash(findstr LISTENING)",
+      "Bash(taskkill /PID 50172 /F)",
+      "Bash(cmd /c \"taskkill /PID 50172 /F\")",
+      "Bash(cmd /c \"taskkill /PID 50172 /F 2>&1\")"
+    ]
+  }
+}

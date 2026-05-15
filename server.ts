@@ -1,7 +1,7 @@
 import { createServer, IncomingMessage, ServerResponse } from "http";
 import { scraper } from "./src/index.js";
 
-const PORT = 3000;
+const PORT = Number(process.env.PORT) || 3000;
 
 function parseBody(req: IncomingMessage): Promise<any> {
     return new Promise((resolve, reject) => {
